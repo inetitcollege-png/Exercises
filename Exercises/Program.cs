@@ -6,7 +6,7 @@ namespace Exercises
     {
         static void Main(string[] args)
         {
-            Ex116 ex = new();
+            Ex115 ex = new();
             ex.Test();
         }
     }
